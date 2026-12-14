@@ -52,10 +52,6 @@ Phân tích dữ liệu bán xe đạp tại châu Âu trong giai đoạn **2011
 
 Dự án cung cấp góc nhìn tổng quan về hiệu suất bán hàng, giúp nhận diện nhóm sản phẩm đóng góp lớn và so sánh biên lợi nhuận giữa các thị trường. Các kết quả có thể làm cơ sở cho việc đánh giá hiệu quả kinh doanh và nghiên cứu sâu hơn về chiến lược sản phẩm, thị trường.
 
-## Dashboard
-
-> Thêm ảnh dashboard Power BI vào thư mục `assets/` của repository và cập nhật đường dẫn ảnh tại đây để người xem có thể xem nhanh trên GitHub và thiết bị di động.
-
 ## Công cụ sử dụng
 
 - **Python:** Pandas – xử lý và làm sạch dữ liệu.
